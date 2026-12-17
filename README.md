@@ -82,7 +82,7 @@ https://pixelvault.dev/ | + | - | - | ? | - | - | 1 hour / hybrid | 2 / 5 | ? | 
 https://postimages.org/ | + | + | + | + | + | - | Unlimited? | 24 | 1280 |  | + | + | PNG, JPG and ? | + | + | - | - | + | + | + | - | - | - | - | - | - | + | - | + | - | -? | [postimages](Additional_info_RU.md#postimages) | 
 https://imgbox.com/ | + | + | + | + | - | - | Unlimited | 10 | Unlimited? | -? | + | - | JPG, PNG, GIF | - | + | - | + | + | - | - | - | - | - | + | - | - | + | - | + | - | + | - | [imgbox](Additional_info_RU.md#imgbox) |
 https://mini-tools.uk/upload | + | - | - | - | - | - | 1, 7, 30 / permanent with approved code | 5 | ? | - | + | - | PNG, JPEG, GIF, WEBP | - | + | - | - | + | - | - | - | - | - | - | - | - | ? | - | - | - | - | - | [mini-tools](Additional_info_RU.md#mini-toolsuk) | 
-https://imagg.cc/ | + | - | + | + | - | - | 1 hour, 1, 7 or 30 days / same, Premium: while subscribed | 7/7 (Premium 25) | 16384×16384, up to 50 MP | - | + | - | JPG, PNG, WEBP, GIF, HEIC | HEIC->JPG | - | - | - | + | - | - | - | - | - | - | - | - | + | - | + | + | - | - | [imagg](Additional_info_EN.md#imagg) | 
+https://imagg.cc/ | + | - | + | + | - | - | 1 hour, 1, 7 or 30 days / same, Premium and Pro: permanent | 7/7 (Premium 25, Pro 50) | 16384×16384, up to 50 MP | - | + | - | JPG, PNG, WEBP, GIF, HEIC | HEIC->JPG | - | - | - | + | - | - | - | - | - | - | - | - | + | - | + | + | - | - | [imagg](Additional_info_EN.md#imagg) | 
 https://imageupload.io/ |
 https://www.imagebam.com/ |
 https://photobucket.com/ |

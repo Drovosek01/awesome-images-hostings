@@ -68,9 +68,9 @@ The page supports PNG, JPEG, GIF, and WEBP images up to 5 MB. Anonymous temporar
 ### imagg
 
 - Gives a direct link to the file itself (`https://i.imagg.cc/….png`), with no viewing page and no ads around the image
-- Uploads without an account; the uploader picks how long the link works: 1 hour, 1 day, 7 days or 30 days. Premium keeps links while subscribed
+- Uploads without an account; the uploader picks how long the link works: 1 hour, 1 day, 7 days or 30 days. Links on the paid plans (Premium, Pro) are permanent
 - iPhone HEIC photos are converted to JPG on upload
 - GPS location and camera serial numbers are removed from photos by default, without re-encoding
 - Free API with an API key from a free account, and a ready ShareX config: https://imagg.cc/api/
-- Interface in 12 languages
+- Interface in 15 languages
 - The service is run by the person submitting this entry
