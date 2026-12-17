@@ -64,3 +64,13 @@ Agent-first image hosting on Cloudflare's edge. REST API + OpenAPI 3.1 + a remot
 Mini-Tools.uk Upload is a small free image hosting and image-to-link page for quick sharing. It lets a user upload an image and copy a direct image URL, Markdown image link, HTML image tag, or BBCode snippet.
 
 The page supports PNG, JPEG, GIF, and WEBP images up to 5 MB. Anonymous temporary uploads can be kept for 1 day, 7 days, or 30 days; long-term storage requires an approved storage code. This makes it useful for GitHub README images, Markdown documentation, issue comments, forum posts, support tickets, product screenshots, and other cases where someone needs to upload an image and get a shareable URL.
+
+### imagg
+
+- Gives a direct link to the file itself (`https://i.imagg.cc/….png`), with no viewing page and no ads around the image
+- Uploads without an account; the uploader picks how long the link works: 1 hour, 1 day, 7 days or 30 days. Links on the paid plans (Premium, Pro) are permanent
+- iPhone HEIC photos are converted to JPG on upload
+- GPS location and camera serial numbers are removed from photos by default, without re-encoding
+- Free API with an API key from a free account, and a ready ShareX config: https://imagg.cc/api/
+- Interface in 15 languages
+- The service is run by the person submitting this entry
